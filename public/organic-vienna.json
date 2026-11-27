@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T13:49:29.721Z",
+  "generatedAt": "2026-11-27T14:41:38.692Z",
   "count": 2000,
   "stores": [
     "billa",
@@ -2354,10 +2354,14 @@
     {
       "name": "BILLA Bio Beerenmix",
       "store": "billa",
-      "price": 4.19,
+      "price": 5.59,
       "unit": "g",
       "quantity": 300,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 5.59
+        },
         {
           "date": "2026-11-20",
           "price": 4.19
@@ -2365,10 +2369,6 @@
         {
           "date": "2026-08-02",
           "price": 5.59
-        },
-        {
-          "date": "2026-07-31",
-          "price": 4.19
         }
       ]
     },
@@ -2390,6 +2390,19 @@
         {
           "date": "2024-06-14",
           "price": 4.49
+        }
+      ]
+    },
+    {
+      "name": "BILLA Bio Belugalinse mit Balsamico Aufstrich & Dip",
+      "store": "billa",
+      "price": 1.99,
+      "unit": "g",
+      "quantity": 180,
+      "priceHistory": [
+        {
+          "date": "2026-11-26",
+          "price": 1.99
         }
       ]
     },
@@ -3295,10 +3308,14 @@
     {
       "name": "BILLA Bio Himbeeren",
       "store": "billa",
-      "price": 2.99,
+      "price": 3.99,
       "unit": "g",
       "quantity": 300,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 3.99
+        },
         {
           "date": "2026-11-20",
           "price": 2.99
@@ -3306,10 +3323,6 @@
         {
           "date": "2026-09-24",
           "price": 3.99
-        },
-        {
-          "date": "2026-08-02",
-          "price": 5.59
         }
       ]
     },
@@ -3560,10 +3573,14 @@
     {
       "name": "BILLA Bio Kidney Bohnen",
       "store": "billa",
-      "price": 1.12,
+      "price": 1.09,
       "unit": "g",
       "quantity": 420,
       "priceHistory": [
+        {
+          "date": "2026-11-26",
+          "price": 1.09
+        },
         {
           "date": "2026-11-05",
           "price": 1.12
@@ -3571,10 +3588,6 @@
         {
           "date": "2026-09-24",
           "price": 1.09
-        },
-        {
-          "date": "2026-08-02",
-          "price": 1.39
         }
       ]
     },
@@ -4329,10 +4342,14 @@
     {
       "name": "BILLA Bio Protein Plus Gemüse Mischung",
       "store": "billa",
-      "price": 2.85,
+      "price": 3.8,
       "unit": "g",
       "quantity": 450,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 3.8
+        },
         {
           "date": "2026-11-20",
           "price": 2.85
@@ -4449,6 +4466,19 @@
       ]
     },
     {
+      "name": "BILLA Bio Rinderwürfel",
+      "store": "billa",
+      "price": 1.79,
+      "unit": "g",
+      "quantity": 66,
+      "priceHistory": [
+        {
+          "date": "2026-11-26",
+          "price": 1.79
+        }
+      ]
+    },
+    {
       "name": "BILLA Bio Roggen-Sauerteig Getrocknet",
       "store": "billa",
       "price": 0.69,
@@ -4472,10 +4502,14 @@
     {
       "name": "BILLA Bio Rote Linsen",
       "store": "billa",
-      "price": 2.79,
+      "price": 2.19,
       "unit": "g",
       "quantity": 500,
       "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 2.19
+        },
         {
           "date": "2026-08-02",
           "price": 2.79
@@ -4483,10 +4517,6 @@
         {
           "date": "2026-07-31",
           "price": 2.09
-        },
-        {
-          "date": "2026-06-21",
-          "price": 2.79
         }
       ]
     },
@@ -4802,6 +4832,19 @@
       ]
     },
     {
+      "name": "BILLA Bio Tomate mit Basilikum Aufstrich & Dip",
+      "store": "billa",
+      "price": 1.99,
+      "unit": "g",
+      "quantity": 180,
+      "priceHistory": [
+        {
+          "date": "2026-11-26",
+          "price": 1.99
+        }
+      ]
+    },
+    {
       "name": "BILLA Bio Tomaten",
       "store": "billa",
       "price": 2.84,
@@ -4867,10 +4910,14 @@
     {
       "name": "BILLA Bio Tomatenketchup",
       "store": "billa",
-      "price": 2.28,
+      "price": 2.18,
       "unit": "g",
       "quantity": 550,
       "priceHistory": [
+        {
+          "date": "2026-11-26",
+          "price": 2.18
+        },
         {
           "date": "2026-09-24",
           "price": 2.28
@@ -4878,10 +4925,6 @@
         {
           "date": "2026-08-02",
           "price": 3.49
-        },
-        {
-          "date": "2026-07-31",
-          "price": 2.62
         }
       ]
     },
@@ -4937,6 +4980,32 @@
         {
           "date": "2026-04-12",
           "price": 2.69
+        }
+      ]
+    },
+    {
+      "name": "BILLA Bio Trinkmahlzeit Kaffee",
+      "store": "billa",
+      "price": 3.79,
+      "unit": "ml",
+      "quantity": 500,
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 3.79
+        }
+      ]
+    },
+    {
+      "name": "BILLA Bio Trinkmahlzeit Vanille",
+      "store": "billa",
+      "price": 3.79,
+      "unit": "ml",
+      "quantity": 500,
+      "priceHistory": [
+        {
+          "date": "2026-11-24",
+          "price": 3.79
         }
       ]
     },
@@ -5082,10 +5151,14 @@
     {
       "name": "BILLA Bio Zitronensaft",
       "store": "billa",
-      "price": 1.59,
+      "price": 1.79,
       "unit": "ml",
       "quantity": 250,
       "priceHistory": [
+        {
+          "date": "2026-11-26",
+          "price": 1.79
+        },
         {
           "date": "2026-08-02",
           "price": 1.59
@@ -5093,10 +5166,6 @@
         {
           "date": "2026-07-31",
           "price": 1.19
-        },
-        {
-          "date": "2026-06-21",
-          "price": 1.59
         }
       ]
     },
@@ -5250,10 +5319,14 @@
     {
       "name": "BILLA getrocknete Kichererbsen",
       "store": "billa",
-      "price": 1.19,
+      "price": 1.49,
       "unit": "g",
       "quantity": 500,
       "priceHistory": [
+        {
+          "date": "2026-11-26",
+          "price": 1.49
+        },
         {
           "date": "2026-09-24",
           "price": 1.19
@@ -5261,10 +5334,6 @@
         {
           "date": "2025-09-22",
           "price": 1.79
-        },
-        {
-          "date": "2025-09-08",
-          "price": 1.34
         }
       ]
     },
@@ -9818,10 +9887,14 @@
     {
       "name": "Ja! Natürlich Babykarotten",
       "store": "billa",
-      "price": 2.03,
+      "price": 2.71,
       "unit": "g",
       "quantity": 300,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 2.71
+        },
         {
           "date": "2026-11-20",
           "price": 2.03
@@ -9829,10 +9902,6 @@
         {
           "date": "2026-08-02",
           "price": 2.71
-        },
-        {
-          "date": "2026-07-31",
-          "price": 2.03
         }
       ]
     },
@@ -11268,10 +11337,14 @@
     {
       "name": "Ja! Natürlich Blattspinat Minis",
       "store": "billa",
-      "price": 2.61,
+      "price": 3.48,
       "unit": "g",
       "quantity": 400,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 3.48
+        },
         {
           "date": "2026-11-20",
           "price": 2.61
@@ -11279,10 +11352,6 @@
         {
           "date": "2026-10-15",
           "price": 3.48
-        },
-        {
-          "date": "2026-10-08",
-          "price": 2.85
         }
       ]
     },
@@ -11604,10 +11673,14 @@
     {
       "name": "Ja! Natürlich Cremespinat",
       "store": "billa",
-      "price": 2.14,
+      "price": 2.85,
       "unit": "g",
       "quantity": 450,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 2.85
+        },
         {
           "date": "2026-11-20",
           "price": 2.14
@@ -11615,10 +11688,6 @@
         {
           "date": "2026-08-02",
           "price": 2.85
-        },
-        {
-          "date": "2026-07-31",
-          "price": 2.14
         }
       ]
     },
@@ -12274,6 +12343,19 @@
       ]
     },
     {
+      "name": "Ja! Natürlich Hafer Barista",
+      "store": "billa",
+      "price": 2.49,
+      "unit": "ml",
+      "quantity": 1000,
+      "priceHistory": [
+        {
+          "date": "2026-11-25",
+          "price": 2.49
+        }
+      ]
+    },
+    {
       "name": "Ja! Natürlich Hafer Drink",
       "store": "billa",
       "price": 1.19,
@@ -12864,10 +12946,14 @@
     {
       "name": "Ja! Natürlich Junge Erbsen",
       "store": "billa",
-      "price": 2.62,
+      "price": 3.49,
       "unit": "g",
       "quantity": 750,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 3.49
+        },
         {
           "date": "2026-11-20",
           "price": 2.62
@@ -12875,10 +12961,6 @@
         {
           "date": "2026-10-29",
           "price": 3.49
-        },
-        {
-          "date": "2026-09-24",
-          "price": 3.7
         }
       ]
     },
@@ -13368,10 +13450,14 @@
     {
       "name": "Ja! Natürlich Mini Gurken",
       "store": "billa",
-      "price": 2.85,
+      "price": 3.32,
       "unit": "g",
       "quantity": 400,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 3.32
+        },
         {
           "date": "2026-11-18",
           "price": 2.85
@@ -13379,10 +13465,6 @@
         {
           "date": "2026-03-01",
           "price": 2.99
-        },
-        {
-          "date": "2026-02-27",
-          "price": 2.24
         }
       ]
     },
@@ -13452,10 +13534,14 @@
     {
       "name": "Ja! Natürlich Orangen",
       "store": "billa",
-      "price": 2.99,
+      "price": 2.79,
       "unit": "g",
       "quantity": 1000,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 2.79
+        },
         {
           "date": "2026-11-03",
           "price": 2.99
@@ -13463,10 +13549,6 @@
         {
           "date": "2026-10-28",
           "price": 3.49
-        },
-        {
-          "date": "2026-09-01",
-          "price": 3.99
         }
       ]
     },
@@ -13860,10 +13942,14 @@
     {
       "name": "Ja! Natürlich Rindsminutensteak",
       "store": "billa",
-      "price": 27.99,
+      "price": 29.99,
       "unit": "g",
       "quantity": 1000,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 29.99
+        },
         {
           "date": "2026-11-20",
           "price": 27.99
@@ -13871,10 +13957,6 @@
         {
           "date": "2026-11-12",
           "price": 29.99
-        },
-        {
-          "date": "2026-11-05",
-          "price": 27.99
         }
       ]
     },
@@ -14419,10 +14501,14 @@
     {
       "name": "Ja! Natürlich Spinat-Käseknödel",
       "store": "billa",
-      "price": 2.99,
+      "price": 3.99,
       "unit": "g",
       "quantity": 400,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 3.99
+        },
         {
           "date": "2026-11-20",
           "price": 2.99
@@ -14430,10 +14516,6 @@
         {
           "date": "2026-08-02",
           "price": 3.99
-        },
-        {
-          "date": "2026-07-31",
-          "price": 2.99
         }
       ]
     },
@@ -15566,6 +15648,19 @@
       ]
     },
     {
+      "name": "Ja!Natürlich Bio Weizenmehl Griffig",
+      "store": "billa",
+      "price": 0.85,
+      "unit": "g",
+      "quantity": 1000,
+      "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 0.85
+        }
+      ]
+    },
+    {
       "name": "Joya & Dream Bio Hafer Drink 3x200ml",
       "store": "billa",
       "price": 1.89,
@@ -16028,7 +16123,7 @@
       ]
     },
     {
-      "name": "Lavazza ¡Tierra! for Planet Ganze Bohne",
+      "name": "Lavazza ¡Tierra! for Project Ganze Bohne",
       "store": "billa",
       "price": 32.99,
       "unit": "g",
@@ -17161,10 +17256,14 @@
     {
       "name": "Nucao Gefrorene Himbeeren Matcha",
       "store": "billa",
-      "price": 3.67,
+      "price": 4.89,
       "unit": "g",
       "quantity": 120,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 4.89
+        },
         {
           "date": "2026-11-20",
           "price": 3.67
@@ -17178,10 +17277,14 @@
     {
       "name": "Nucao Gefrorene Himbeeren Pistazie",
       "store": "billa",
-      "price": 3.67,
+      "price": 4.89,
       "unit": "g",
       "quantity": 120,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 4.89
+        },
         {
           "date": "2026-11-20",
           "price": 3.67
@@ -19185,10 +19288,14 @@
     {
       "name": "Stadtküche Bio Laibchen Spinat & Käse",
       "store": "billa",
-      "price": 5.69,
+      "price": 7.59,
       "unit": "g",
       "quantity": 400,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 7.59
+        },
         {
           "date": "2026-11-20",
           "price": 5.69
@@ -19196,10 +19303,6 @@
         {
           "date": "2026-07-19",
           "price": 7.59
-        },
-        {
-          "date": "2026-07-17",
-          "price": 5.69
         }
       ]
     },
@@ -19248,10 +19351,14 @@
     {
       "name": "Stadtküche Gnocchi Tomate & Basilikum",
       "store": "billa",
-      "price": 5.24,
+      "price": 6.99,
       "unit": "g",
       "quantity": 400,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 6.99
+        },
         {
           "date": "2026-11-20",
           "price": 5.24
@@ -19259,10 +19366,6 @@
         {
           "date": "2026-07-19",
           "price": 6.99
-        },
-        {
-          "date": "2026-07-17",
-          "price": 5.24
         }
       ]
     },
@@ -19311,10 +19414,14 @@
     {
       "name": "Stadtküche Spinat Knödl",
       "store": "billa",
-      "price": 7.43,
+      "price": 9.9,
       "unit": "g",
       "quantity": 420,
       "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 9.9
+        },
         {
           "date": "2026-11-20",
           "price": 7.43
@@ -19322,10 +19429,6 @@
         {
           "date": "2026-07-19",
           "price": 9.9
-        },
-        {
-          "date": "2026-07-17",
-          "price": 7.43
         }
       ]
     },
@@ -20025,10 +20128,14 @@
     {
       "name": "Vegavita Bio Tempeh Kichererbsen mediterrane Kräuter",
       "store": "billa",
-      "price": 2.99,
+      "price": 2.49,
       "unit": "g",
       "quantity": 200,
       "priceHistory": [
+        {
+          "date": "2026-11-26",
+          "price": 2.49
+        },
         {
           "date": "2026-05-13",
           "price": 2.99
@@ -20036,10 +20143,6 @@
         {
           "date": "2026-05-07",
           "price": 2.49
-        },
-        {
-          "date": "2026-01-22",
-          "price": 2.99
         }
       ]
     },
@@ -20067,10 +20170,14 @@
     {
       "name": "Vegavita Bio Tempeh schwarze Bohne Tamari",
       "store": "billa",
-      "price": 2.99,
+      "price": 2.49,
       "unit": "g",
       "quantity": 200,
       "priceHistory": [
+        {
+          "date": "2026-11-26",
+          "price": 2.49
+        },
         {
           "date": "2026-05-13",
           "price": 2.99
@@ -20078,10 +20185,6 @@
         {
           "date": "2026-05-07",
           "price": 2.49
-        },
-        {
-          "date": "2026-01-22",
-          "price": 2.99
         }
       ]
     },
@@ -38881,145 +38984,6 @@
         {
           "date": "2020-09-28",
           "price": 1.79
-        }
-      ]
-    },
-    {
-      "name": "SPAR Natur*pur Bio-Salattomaten",
-      "store": "spar",
-      "price": 2.37,
-      "unit": "g",
-      "quantity": 500,
-      "priceHistory": [
-        {
-          "date": "2026-07-01",
-          "price": 2.37
-        },
-        {
-          "date": "2026-05-25",
-          "price": 2.49
-        },
-        {
-          "date": "2026-04-27",
-          "price": 2.99
-        }
-      ]
-    },
-    {
-      "name": "SPAR Natur*pur Bio-Salbei-Tee Salbei 20 Teebeutel",
-      "store": "spar",
-      "price": 2.99,
-      "unit": "stk",
-      "quantity": 20,
-      "priceHistory": [
-        {
-          "date": "2026-04-20",
-          "price": 2.99
-        }
-      ]
-    },
-    {
-      "name": "SPAR Natur*pur Bio-Salbei-Tee lose",
-      "store": "spar",
-      "price": 3.19,
-      "unit": "g",
-      "quantity": 40,
-      "priceHistory": [
-        {
-          "date": "2025-07-22",
-          "price": 3.19
-        },
-        {
-          "date": "2023-05-05",
-          "price": 2.99
-        },
-        {
-          "date": "2023-01-20",
-          "price": 2.59
-        }
-      ]
-    },
-    {
-      "name": "SPAR Natur*pur Bio-Sauermilch 3,5% Fett",
-      "store": "spar",
-      "price": 0.99,
-      "unit": "l",
-      "quantity": 0.5,
-      "priceHistory": [
-        {
-          "date": "2022-12-01",
-          "price": 0.99
-        },
-        {
-          "date": "2022-11-10",
-          "price": 0.89
-        },
-        {
-          "date": "2022-10-12",
-          "price": 0.69
-        }
-      ]
-    },
-    {
-      "name": "SPAR Natur*pur Bio-Sauerrahm",
-      "store": "spar",
-      "price": 2.09,
-      "unit": "g",
-      "quantity": 450,
-      "priceHistory": [
-        {
-          "date": "2025-07-12",
-          "price": 2.09
-        },
-        {
-          "date": "2024-03-21",
-          "price": 1.75
-        },
-        {
-          "date": "2024-03-13",
-          "price": 1.49
-        }
-      ]
-    },
-    {
-      "name": "SPAR Natur*pur Bio-Sauerrahm aus Wiesenmilch",
-      "store": "spar",
-      "price": 1.29,
-      "unit": "g",
-      "quantity": 250,
-      "priceHistory": [
-        {
-          "date": "2026-05-01",
-          "price": 1.29
-        },
-        {
-          "date": "2025-07-12",
-          "price": 1.19
-        },
-        {
-          "date": "2025-05-14",
-          "price": 0.99
-        }
-      ]
-    },
-    {
-      "name": "SPAR Natur*pur Bio-Schaf-Frischkäse Natur",
-      "store": "spar",
-      "price": 2.19,
-      "unit": "g",
-      "quantity": 140,
-      "priceHistory": [
-        {
-          "date": "2022-10-18",
-          "price": 2.19
-        },
-        {
-          "date": "2022-09-30",
-          "price": 2.39
-        },
-        {
-          "date": "2022-03-09",
-          "price": 2.19
         }
       ]
     }
