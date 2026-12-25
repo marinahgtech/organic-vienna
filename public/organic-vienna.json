@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:56:02.102Z",
+  "generatedAt": "2026-12-25T11:55:45.862Z",
   "count": 2000,
   "stores": [
     "billa",
@@ -2186,10 +2186,14 @@
     {
       "name": "BILLA Bio Apfel-Ingwer-Shot",
       "store": "billa",
-      "price": 0.89,
+      "price": 1.19,
       "unit": "ml",
       "quantity": 150,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 1.19
+        },
         {
           "date": "2026-12-18",
           "price": 0.89
@@ -2197,10 +2201,6 @@
         {
           "date": "2026-10-08",
           "price": 1.19
-        },
-        {
-          "date": "2026-08-03",
-          "price": 1.29
         }
       ]
     },
@@ -2228,10 +2228,14 @@
     {
       "name": "BILLA Bio Apfelsaft",
       "store": "billa",
-      "price": 1.27,
+      "price": 1.69,
       "unit": "ml",
       "quantity": 1000,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 1.69
+        },
         {
           "date": "2026-12-18",
           "price": 1.27
@@ -2239,10 +2243,6 @@
         {
           "date": "2026-09-24",
           "price": 1.69
-        },
-        {
-          "date": "2026-08-02",
-          "price": 2.19
         }
       ]
     },
@@ -2270,10 +2270,14 @@
     {
       "name": "BILLA Bio Apfelsaft mit stillem Wasser",
       "store": "billa",
-      "price": 1.34,
+      "price": 1.79,
       "unit": "ml",
       "quantity": 600,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 1.79
+        },
         {
           "date": "2026-12-18",
           "price": 1.34
@@ -2281,10 +2285,6 @@
         {
           "date": "2026-10-08",
           "price": 1.79
-        },
-        {
-          "date": "2026-09-24",
-          "price": 1.49
         }
       ]
     },
@@ -4225,10 +4225,14 @@
     {
       "name": "BILLA Bio Orangensaft",
       "store": "billa",
-      "price": 1.87,
+      "price": 2.49,
       "unit": "ml",
       "quantity": 1000,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 2.49
+        },
         {
           "date": "2026-12-18",
           "price": 1.87
@@ -4236,20 +4240,20 @@
         {
           "date": "2026-09-24",
           "price": 2.49
-        },
-        {
-          "date": "2026-08-02",
-          "price": 2.69
         }
       ]
     },
     {
       "name": "BILLA Bio Orangensaft mit stillem Wasser",
       "store": "billa",
-      "price": 1.34,
+      "price": 1.79,
       "unit": "ml",
       "quantity": 600,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 1.79
+        },
         {
           "date": "2026-12-18",
           "price": 1.34
@@ -4257,10 +4261,6 @@
         {
           "date": "2026-10-08",
           "price": 1.79
-        },
-        {
-          "date": "2026-09-24",
-          "price": 1.49
         }
       ]
     },
@@ -4621,15 +4621,15 @@
       "quantity": 100,
       "priceHistory": [
         {
-          "date": "2026-09-17",
+          "date": "2026-12-23",
           "price": 3.99
         },
         {
-          "date": "2026-09-03",
-          "price": 4.99
+          "date": "2026-12-22",
+          "price": 2.99
         },
         {
-          "date": "2026-08-03",
+          "date": "2026-09-17",
           "price": 3.99
         }
       ]
@@ -5185,10 +5185,14 @@
     {
       "name": "BILLA Bio Zitronensaft",
       "store": "billa",
-      "price": 1.34,
+      "price": 1.79,
       "unit": "ml",
       "quantity": 250,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 1.79
+        },
         {
           "date": "2026-12-18",
           "price": 1.34
@@ -5196,10 +5200,6 @@
         {
           "date": "2026-11-26",
           "price": 1.79
-        },
-        {
-          "date": "2026-08-02",
-          "price": 1.59
         }
       ]
     },
@@ -9753,10 +9753,14 @@
     {
       "name": "Ja! Natürlich Apfel-Birnesaft",
       "store": "billa",
-      "price": 1.34,
+      "price": 1.79,
       "unit": "ml",
       "quantity": 1000,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 1.79
+        },
         {
           "date": "2026-12-18",
           "price": 1.34
@@ -9764,10 +9768,6 @@
         {
           "date": "2026-12-05",
           "price": 1.79
-        },
-        {
-          "date": "2026-09-24",
-          "price": 1.99
         }
       ]
     },
@@ -9879,10 +9879,14 @@
     {
       "name": "Ja! Natürlich Apfelsaft",
       "store": "billa",
-      "price": 1.12,
+      "price": 1.49,
       "unit": "ml",
       "quantity": 1000,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 1.49
+        },
         {
           "date": "2026-12-18",
           "price": 1.12
@@ -9890,10 +9894,6 @@
         {
           "date": "2026-10-22",
           "price": 1.49
-        },
-        {
-          "date": "2026-09-24",
-          "price": 1.79
         }
       ]
     },
@@ -10857,6 +10857,19 @@
         {
           "date": "2026-11-28",
           "price": 24.99
+        }
+      ]
+    },
+    {
+      "name": "Ja! Natürlich Bio Wiener hauchfein",
+      "store": "billa",
+      "price": 2.79,
+      "unit": "g",
+      "quantity": 100,
+      "priceHistory": [
+        {
+          "date": "2026-12-23",
+          "price": 2.79
         }
       ]
     },
@@ -12762,10 +12775,14 @@
     {
       "name": "Ja! Natürlich Ingwer-Apfel Shot",
       "store": "billa",
-      "price": 2.54,
+      "price": 3.39,
       "unit": "ml",
       "quantity": 280,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 3.39
+        },
         {
           "date": "2026-12-18",
           "price": 2.54
@@ -12773,10 +12790,6 @@
         {
           "date": "2026-08-02",
           "price": 3.39
-        },
-        {
-          "date": "2026-07-31",
-          "price": 2.54
         }
       ]
     },
@@ -13119,10 +13132,14 @@
     {
       "name": "Ja! Natürlich Karottensaft",
       "store": "billa",
-      "price": 1.64,
+      "price": 2.19,
       "unit": "ml",
       "quantity": 500,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 2.19
+        },
         {
           "date": "2026-12-18",
           "price": 1.64
@@ -13130,10 +13147,6 @@
         {
           "date": "2026-08-02",
           "price": 2.19
-        },
-        {
-          "date": "2026-07-31",
-          "price": 1.64
         }
       ]
     },
@@ -15831,10 +15844,14 @@
     {
       "name": "Klosterkitchen Double Shot Ingwer-Granatapfel",
       "store": "billa",
-      "price": 1.87,
+      "price": 2.49,
       "unit": "ml",
       "quantity": 60,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 2.49
+        },
         {
           "date": "2026-12-18",
           "price": 1.87
@@ -15842,10 +15859,6 @@
         {
           "date": "2025-08-11",
           "price": 2.49
-        },
-        {
-          "date": "2025-08-04",
-          "price": 1.87
         }
       ]
     },
@@ -16831,10 +16844,14 @@
     {
       "name": "Mohr-Sederl Apfelsaft gspritzt",
       "store": "billa",
-      "price": 2.09,
+      "price": 2.79,
       "unit": "ml",
       "quantity": 330,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 2.79
+        },
         {
           "date": "2026-12-18",
           "price": 2.09
@@ -16842,20 +16859,20 @@
         {
           "date": "2026-11-05",
           "price": 2.79
-        },
-        {
-          "date": "2026-10-22",
-          "price": 1.95
         }
       ]
     },
     {
       "name": "Mohr-Sederl Bio Apfelsaft",
       "store": "billa",
-      "price": 3.74,
+      "price": 4.99,
       "unit": "ml",
       "quantity": 1000,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 4.99
+        },
         {
           "date": "2026-12-18",
           "price": 3.74
@@ -16863,10 +16880,6 @@
         {
           "date": "2026-11-05",
           "price": 4.99
-        },
-        {
-          "date": "2026-10-22",
-          "price": 3.49
         }
       ]
     },
@@ -19162,10 +19175,14 @@
     {
       "name": "Schäfer Biosäfte Karotten-Apfelsaft",
       "store": "billa",
-      "price": 2.24,
+      "price": 2.99,
       "unit": "ml",
       "quantity": 700,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 2.99
+        },
         {
           "date": "2026-12-18",
           "price": 2.24
@@ -19173,20 +19190,20 @@
         {
           "date": "2026-11-05",
           "price": 2.99
-        },
-        {
-          "date": "2026-10-22",
-          "price": 2.09
         }
       ]
     },
     {
       "name": "Schäfer Biosäfte Marillen-Apfelsaft",
       "store": "billa",
-      "price": 2.24,
+      "price": 2.99,
       "unit": "ml",
       "quantity": 700,
       "priceHistory": [
+        {
+          "date": "2026-12-20",
+          "price": 2.99
+        },
         {
           "date": "2026-12-18",
           "price": 2.24
@@ -19194,10 +19211,6 @@
         {
           "date": "2026-11-05",
           "price": 2.99
-        },
-        {
-          "date": "2026-10-22",
-          "price": 2.09
         }
       ]
     },
@@ -38970,19 +38983,6 @@
         },
         {
           "date": "2026-03-30",
-          "price": 1.99
-        }
-      ]
-    },
-    {
-      "name": "SPAR Natur*pur Bio-Salat-Mix",
-      "store": "spar",
-      "price": 1.99,
-      "unit": "g",
-      "quantity": 150,
-      "priceHistory": [
-        {
-          "date": "2025-12-22",
           "price": 1.99
         }
       ]
