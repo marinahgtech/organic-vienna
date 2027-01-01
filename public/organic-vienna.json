@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:55:45.862Z",
+  "generatedAt": "2027-01-01T13:24:21.876Z",
   "count": 2000,
   "stores": [
     "billa",
@@ -15,15 +15,15 @@
       "quantity": 750,
       "priceHistory": [
         {
-          "date": "2026-11-01",
+          "date": "2027-01-01",
           "price": 14.99
         },
         {
-          "date": "2026-10-30",
+          "date": "2026-12-28",
           "price": 11.24
         },
         {
-          "date": "2026-03-29",
+          "date": "2026-11-01",
           "price": 14.99
         }
       ]
@@ -3514,10 +3514,14 @@
     {
       "name": "BILLA Bio Kichererbsen Curry",
       "store": "billa",
-      "price": 3.99,
+      "price": 4.29,
       "unit": "g",
       "quantity": 400,
       "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 4.29
+        },
         {
           "date": "2026-08-02",
           "price": 3.99
@@ -3525,10 +3529,6 @@
         {
           "date": "2026-07-31",
           "price": 2.99
-        },
-        {
-          "date": "2026-06-21",
-          "price": 3.99
         }
       ]
     },
@@ -4267,10 +4267,14 @@
     {
       "name": "BILLA Bio Paprika",
       "store": "billa",
-      "price": 2.66,
+      "price": 2.99,
       "unit": "stk",
       "quantity": 2,
       "priceHistory": [
+        {
+          "date": "2026-12-29",
+          "price": 2.99
+        },
         {
           "date": "2026-08-02",
           "price": 2.66
@@ -4278,10 +4282,6 @@
         {
           "date": "2026-07-31",
           "price": 2
-        },
-        {
-          "date": "2026-07-01",
-          "price": 2.66
         }
       ]
     },
@@ -5542,10 +5542,14 @@
     {
       "name": "Bio.k. Chili-Bohnen Aufstrich",
       "store": "billa",
-      "price": 2.19,
+      "price": 2.29,
       "unit": "g",
       "quantity": 125,
       "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 2.29
+        },
         {
           "date": "2026-04-18",
           "price": 2.19
@@ -5553,20 +5557,20 @@
         {
           "date": "2025-09-15",
           "price": 1.99
-        },
-        {
-          "date": "2025-09-08",
-          "price": 1.49
         }
       ]
     },
     {
       "name": "Bio.k. Tomate-Basilikum Aufstrich",
       "store": "billa",
-      "price": 2.19,
+      "price": 2.29,
       "unit": "g",
       "quantity": 125,
       "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 2.29
+        },
         {
           "date": "2026-04-17",
           "price": 2.19
@@ -5574,10 +5578,6 @@
         {
           "date": "2025-09-15",
           "price": 1.99
-        },
-        {
-          "date": "2025-09-08",
-          "price": 1.49
         }
       ]
     },
@@ -7706,15 +7706,15 @@
       "quantity": 750,
       "priceHistory": [
         {
-          "date": "2026-11-01",
+          "date": "2027-01-01",
           "price": 9.99
         },
         {
-          "date": "2026-10-30",
+          "date": "2026-12-28",
           "price": 7.49
         },
         {
-          "date": "2026-03-29",
+          "date": "2026-11-01",
           "price": 9.99
         }
       ]
@@ -11423,15 +11423,15 @@
       "quantity": 750,
       "priceHistory": [
         {
-          "date": "2026-11-01",
+          "date": "2027-01-01",
           "price": 7.49
         },
         {
-          "date": "2026-10-30",
+          "date": "2026-12-28",
           "price": 5.62
         },
         {
-          "date": "2026-08-02",
+          "date": "2026-11-01",
           "price": 7.49
         }
       ]
@@ -11880,10 +11880,14 @@
     {
       "name": "Ja! Natürlich Emmentaler Scheiben",
       "store": "billa",
-      "price": 2.39,
+      "price": 2.56,
       "unit": "g",
       "quantity": 150,
       "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "price": 2.56
+        },
         {
           "date": "2026-12-03",
           "price": 2.39
@@ -11891,10 +11895,6 @@
         {
           "date": "2026-11-19",
           "price": 2.29
-        },
-        {
-          "date": "2026-09-24",
-          "price": 2.39
         }
       ]
     },
@@ -12342,10 +12342,14 @@
     {
       "name": "Ja! Natürlich Griechischer Ziegenkäse",
       "store": "billa",
-      "price": 2.89,
+      "price": 2.99,
       "unit": "g",
       "quantity": 150,
       "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "price": 2.99
+        },
         {
           "date": "2026-08-02",
           "price": 2.89
@@ -12353,10 +12357,6 @@
         {
           "date": "2026-07-31",
           "price": 2.17
-        },
-        {
-          "date": "2026-07-30",
-          "price": 2.89
         }
       ]
     },
@@ -13859,10 +13859,14 @@
     {
       "name": "Ja! Natürlich Rinderfaschiertes",
       "store": "billa",
-      "price": 6.28,
+      "price": 5.49,
       "unit": "g",
       "quantity": 360,
       "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 5.49
+        },
         {
           "date": "2026-12-17",
           "price": 6.28
@@ -13870,10 +13874,6 @@
         {
           "date": "2026-12-10",
           "price": 5.99
-        },
-        {
-          "date": "2026-10-29",
-          "price": 6.28
         }
       ]
     },
@@ -14208,10 +14208,14 @@
     {
       "name": "Ja! Natürlich Schafmischkäse im Kräutermantel",
       "store": "billa",
-      "price": 2.29,
+      "price": 2.49,
       "unit": "g",
       "quantity": 135,
       "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "price": 2.49
+        },
         {
           "date": "2026-08-06",
           "price": 2.29
@@ -14219,20 +14223,20 @@
         {
           "date": "2026-08-02",
           "price": 1.99
-        },
-        {
-          "date": "2026-07-31",
-          "price": 1.49
         }
       ]
     },
     {
       "name": "Ja! Natürlich Schafmischkäse light",
       "store": "billa",
-      "price": 2.29,
+      "price": 2.49,
       "unit": "g",
       "quantity": 135,
       "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "price": 2.49
+        },
         {
           "date": "2026-08-06",
           "price": 2.29
@@ -14240,10 +14244,6 @@
         {
           "date": "2026-08-02",
           "price": 1.99
-        },
-        {
-          "date": "2026-07-31",
-          "price": 1.49
         }
       ]
     },
@@ -14313,10 +14313,14 @@
     {
       "name": "Ja! Natürlich Scharfe Mini-Käsekrainer",
       "store": "billa",
-      "price": 4.89,
+      "price": 3.69,
       "unit": "g",
       "quantity": 200,
       "priceHistory": [
+        {
+          "date": "2026-12-28",
+          "price": 3.69
+        },
         {
           "date": "2026-12-06",
           "price": 4.89
@@ -14324,10 +14328,6 @@
         {
           "date": "2026-12-04",
           "price": 3.67
-        },
-        {
-          "date": "2026-08-02",
-          "price": 4.89
         }
       ]
     },
@@ -14809,10 +14809,14 @@
     {
       "name": "Ja! Natürlich Toastkäse Scheiben",
       "store": "billa",
-      "price": 2.79,
+      "price": 2.99,
       "unit": "g",
       "quantity": 175,
       "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "price": 2.99
+        },
         {
           "date": "2026-12-03",
           "price": 2.79
@@ -14820,10 +14824,6 @@
         {
           "date": "2026-11-19",
           "price": 2.29
-        },
-        {
-          "date": "2026-09-24",
-          "price": 2.79
         }
       ]
     },
@@ -14935,10 +14935,14 @@
     {
       "name": "Ja! Natürlich Vollmilch länger frisch 3.5%",
       "store": "billa",
-      "price": 1.7,
+      "price": 1.59,
       "unit": "ml",
       "quantity": 1000,
       "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 1.59
+        },
         {
           "date": "2026-09-24",
           "price": 1.7
@@ -14946,10 +14950,6 @@
         {
           "date": "2026-08-02",
           "price": 1.8
-        },
-        {
-          "date": "2026-07-31",
-          "price": 1.35
         }
       ]
     },
@@ -15580,15 +15580,15 @@
       "quantity": 750,
       "priceHistory": [
         {
-          "date": "2026-11-01",
+          "date": "2027-01-01",
           "price": 6.49
         },
         {
-          "date": "2026-10-30",
+          "date": "2026-12-28",
           "price": 4.87
         },
         {
-          "date": "2026-08-02",
+          "date": "2026-11-01",
           "price": 6.49
         }
       ]
@@ -16865,10 +16865,14 @@
     {
       "name": "Mohr-Sederl Bio Apfelsaft",
       "store": "billa",
-      "price": 4.99,
+      "price": 5.29,
       "unit": "ml",
       "quantity": 1000,
       "priceHistory": [
+        {
+          "date": "2026-12-31",
+          "price": 5.29
+        },
         {
           "date": "2026-12-20",
           "price": 4.99
@@ -16876,10 +16880,6 @@
         {
           "date": "2026-12-18",
           "price": 3.74
-        },
-        {
-          "date": "2026-11-05",
-          "price": 4.99
         }
       ]
     },
@@ -17668,10 +17668,14 @@
     {
       "name": "Pflügelmeier Pepi's Erdäpfelsalat",
       "store": "billa",
-      "price": 3.99,
+      "price": 4.39,
       "unit": "g",
       "quantity": 670,
       "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 4.39
+        },
         {
           "date": "2026-11-05",
           "price": 3.99
@@ -17679,20 +17683,20 @@
         {
           "date": "2026-10-22",
           "price": 2.79
-        },
-        {
-          "date": "2025-09-15",
-          "price": 3.99
         }
       ]
     },
     {
       "name": "Pflügelmeier Pepi's Rote Rüben Salat",
       "store": "billa",
-      "price": 2.89,
+      "price": 3.19,
       "unit": "g",
       "quantity": 350,
       "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 3.19
+        },
         {
           "date": "2026-11-05",
           "price": 2.89
@@ -17700,20 +17704,20 @@
         {
           "date": "2026-10-22",
           "price": 2.02
-        },
-        {
-          "date": "2025-09-15",
-          "price": 2.89
         }
       ]
     },
     {
       "name": "Pflügelmeier Pepi's Russenkraut",
       "store": "billa",
-      "price": 3.99,
+      "price": 4.49,
       "unit": "g",
       "quantity": 670,
       "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 4.49
+        },
         {
           "date": "2026-11-05",
           "price": 3.99
@@ -17721,10 +17725,6 @@
         {
           "date": "2026-10-22",
           "price": 2.79
-        },
-        {
-          "date": "2025-09-15",
-          "price": 3.99
         }
       ]
     },
@@ -17744,10 +17744,14 @@
     {
       "name": "Pflügelmeier Pepi's Zucchinisalat",
       "store": "billa",
-      "price": 2.99,
+      "price": 3.29,
       "unit": "g",
       "quantity": 350,
       "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 3.29
+        },
         {
           "date": "2026-11-05",
           "price": 2.99
@@ -17755,20 +17759,20 @@
         {
           "date": "2026-10-22",
           "price": 2.09
-        },
-        {
-          "date": "2026-02-17",
-          "price": 2.99
         }
       ]
     },
     {
       "name": "Pflügelmeier Pepi's Zucchinisalat",
       "store": "billa",
-      "price": 3.99,
+      "price": 4.39,
       "unit": "g",
       "quantity": 670,
       "priceHistory": [
+        {
+          "date": "2027-01-01",
+          "price": 4.39
+        },
         {
           "date": "2026-11-05",
           "price": 3.99
@@ -17776,10 +17780,6 @@
         {
           "date": "2026-10-22",
           "price": 2.79
-        },
-        {
-          "date": "2025-09-15",
-          "price": 3.99
         }
       ]
     },
@@ -17791,15 +17791,15 @@
       "quantity": 750,
       "priceHistory": [
         {
-          "date": "2026-11-01",
+          "date": "2027-01-01",
           "price": 9.99
         },
         {
-          "date": "2026-10-30",
+          "date": "2026-12-28",
           "price": 7.49
         },
         {
-          "date": "2026-03-29",
+          "date": "2026-11-01",
           "price": 9.99
         }
       ]
@@ -19915,15 +19915,15 @@
       "quantity": 750,
       "priceHistory": [
         {
-          "date": "2026-11-01",
+          "date": "2027-01-01",
           "price": 7.99
         },
         {
-          "date": "2026-10-30",
+          "date": "2026-12-28",
           "price": 5.99
         },
         {
-          "date": "2026-03-29",
+          "date": "2026-11-01",
           "price": 7.99
         }
       ]
